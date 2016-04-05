@@ -1,12 +1,13 @@
-brew install imagemagick
+`brew install imagemagick`
 
-[sudo] gem install lolcommits
+`[sudo] gem install lolcommits`
 
-In the git repo "lolcommits --enable"
+In the git repo `lolcommits --enable`
 
 
 Then, open ./git/post-commit and replace the code by the following :
 
+```
 #!/usr/bin/env ruby
 commit = `git log -1 --oneline`
 hash = commit.to_s.split(" ").first
@@ -39,3 +40,4 @@ unless(message.gsub("\n","").end_with?(".jpg"))
 		`git commit --amend --no-verify -m "#{message} #{github_image_url}"`
 	end
 end
+```
