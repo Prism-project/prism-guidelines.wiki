@@ -1,5 +1,3 @@
-# How to configure lolcommit !
-
 `brew install imagemagick`
 
 `[sudo] gem install lolcommits`
